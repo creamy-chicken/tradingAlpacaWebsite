@@ -101,3 +101,15 @@ writeFileSync("dist/server/index.js", serverSource);
 ensureParent("dist/.openai/hosting.json");
 writeFileSync("dist/.openai/hosting.json", readFileSync(".openai/hosting.json", "utf8"));
 
+ensureParent("dist/_appgen_meta/appgarden.json");
+writeFileSync(
+  "dist/_appgen_meta/appgarden.json",
+  `${JSON.stringify(
+    {
+      compatibility_date: "2026-08-03",
+      compatibility_flags: [],
+    },
+    null,
+    2,
+  )}\n`,
+);
