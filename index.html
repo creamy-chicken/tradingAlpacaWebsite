@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automated Stock Trader | Dasha Katkova</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicons/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scroll-meter" aria-hidden="true"></div>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-content" data-reveal>
+          <p class="section-kicker">Python and Alpaca API</p>
+          <h1 id="hero-title">Automated Stock Trader</h1>
+          <p class="hero-byline">By Dasha Katkova</p>
+          <div class="hero-results" aria-label="Project result">
+            <div>
+              <strong>3.8%</strong>
+              <span>increase in 10 days</span>
+            </div>
+            <div>
+              <strong>0.38%</strong>
+              <span>average S&amp;P 500 increase</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="showcase-workbench" aria-labelledby="showcase-title" data-reveal>
+          <h2 id="showcase-title">Live paper trading</h2>
+          <figure class="hero-visual-note screenshot-card">
+            <img src="alpacaScreen.png" alt="Alpaca paper trading dashboard showing portfolio performance." />
+            <figcaption>Alpaca dashboard during the live strategy6 test.</figcaption>
+          </figure>
+        </section>
+      </section>
+
+      <section id="overview" class="section intro-grid">
+        <div class="section-copy" data-reveal>
+          <p class="section-kicker">Project snapshot</p>
+          <h2>I used Alpaca's API and my personal strategies written in Python.</h2>
+          <p>
+            I built an automated stock trader that gathered historical market data, tested strategies against that
+            data, and then connected the final version to live Alpaca data.
+          </p>
+        </div>
+
+        <div class="materials-panel" data-reveal>
+          <p>The materials I used are:</p>
+          <ul>
+            <li>Alpaca's API</li>
+            <li>Python</li>
+            <li>Historical stock data</li>
+            <li>Strategy backtesting</li>
+            <li>Live paper trading data</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="code" class="section code-section" aria-labelledby="code-title">
+        <div class="section-copy" data-reveal>
+          <p class="section-kicker">Code</p>
+          <h2 id="code-title">Python code</h2>
+        </div>
+
+        <div class="code-carousel" data-code-carousel data-reveal>
+          <div class="code-carousel-toolbar">
+            <p><span data-code-position>1 of 11</span> Python files</p>
+            <div>
+              <button class="code-nav-button" type="button" data-code-previous aria-label="Previous code file">
+                &larr;
+              </button>
+              <button class="code-nav-button" type="button" data-code-next aria-label="Next code file">
+                &rarr;
+              </button>
+            </div>
+          </div>
+
+          <article class="code-window">
+            <div class="window-bar">
+              <span aria-hidden="true"></span>
+              <span aria-hidden="true"></span>
+              <span aria-hidden="true"></span>
+              <strong data-code-title>main.py</strong>
+            </div>
+            <pre><code data-code-body></code></pre>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="process-section" aria-label="Build process">
+        <article class="process-entry" data-reveal>
+          <p class="process-copy">I began with learning the basics of stocks and stock trading.</p>
+        </article>
+
+        <article class="process-entry" data-reveal>
+          <p class="process-copy">
+            Then I began with gathering past data from Alpaca to see if I could find any patterns. This is when I
+            began creating strategies to test on historical data.
+          </p>
+          <figure class="process-media wide-media">
+            <img src="apple.png" alt="Apple stock chart used while gathering past market data." />
+            <figcaption>Apple stock data used while looking for patterns.</figcaption>
+          </figure>
+        </article>
+
+        <article class="process-entry" data-reveal>
+          <p class="process-copy">I compared my results from different strategies.</p>
+          <figure class="process-media">
+            <img src="data.png" alt="Backtesting results chart used to compare strategy performance." />
+            <figcaption>Backtesting results from the different strategies.</figcaption>
+          </figure>
+        </article>
+
+        <article class="process-entry" data-reveal>
+          <p class="process-copy">
+            Once I chose my final strategy (strategy6) I connected it to live data. I was able to earn a 3.8% increase
+            in 10 days, while the average increase is 0.38% on the S&amp;P 500.
+          </p>
+          <figure class="process-media">
+            <img src="orders.png" alt="Alpaca orders page showing filled buy and sell orders from the automated trader." />
+            <figcaption>Filled orders from the live paper-trading run.</figcaption>
+          </figure>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Automated Stock Trader</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="code-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

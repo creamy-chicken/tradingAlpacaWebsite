@@ -1,0 +1,13 @@
+[project]
+name = "alpaca-replay-simulator"
+version = "0.1.0"
+description = "Educational Alpaca historical stock replay simulator with a local paper broker."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "alpaca-py",
+    "python-dotenv",
+]
+
+[tool.uv]
+package = false
